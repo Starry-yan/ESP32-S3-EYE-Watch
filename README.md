@@ -201,3 +201,31 @@ idf.py -p COM3 -b 9600 flash
 idf.py -p COM3 monitor
 # 按 Ctrl+] 退出监视器
 ```
+
+## 开发工作流
+
+本项目遵循 GitHub Flow 工作流：
+
+1. **从 main 创建特性分支**
+   ```bash
+   git checkout main
+   git pull origin main
+   git checkout -b feature/your-feature-name
+   ```
+
+2. **开发并提交代码**
+   ```bash
+   git add <files>
+   git commit -m "feat: 描述你的更改"
+   git push origin feature/your-feature-name
+   ```
+
+3. **创建 Pull Request**
+   - 在 GitHub 上比较分支并创建 PR
+   - 填写清晰的 PR 描述
+   - 等待代码审查
+
+4. **合并并清理**
+   - 审查通过后合并 PR
+   - 删除已合并的特性分支
+   - 同步本地 main 分支

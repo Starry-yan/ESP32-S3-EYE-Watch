@@ -1,5 +1,8 @@
 # 编译生成的目录（ESP-IDF 编译产物）
-/build/
+build/
+*/build/
+*/*/build/
+*/*/*/build/
 /bootloader/build/
 /partition_table/
 
